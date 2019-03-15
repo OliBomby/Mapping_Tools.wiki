@@ -1,0 +1,9 @@
+Mapping tools need to know which map they need to work on.
+
+The currently selected beatmap is always visible on the bottom bar of the window.
+
+In order select a beatmap click the 'File' menu at the top right of the window and there will be 2 options for selecting beatmaps:
+- Open Beatmap: will open a file explorer window in which you can find and open your beatmap.
+- Open Current Beatmap: will automaticly get the map which is currently selected in the osu! client.
+
+You can also doubleclick the 'Recent' maps on the home screen to select them.
